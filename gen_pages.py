@@ -299,9 +299,9 @@ main = '''
   <div class="wrap">
     <h1>That page isn't here.</h1>
     <p>Head back to the home page, look at the menu, or call the shop — (832) 807-8712.</p>
-    <p style="margin-top:30px">
-      <a class="btn" href="/">Home</a>&nbsp;&nbsp;
-      <a class="btn-ghost" href="/menu">Menu</a>&nbsp;&nbsp;
+    <p class="ctas">
+      <a class="btn" href="/">Home</a>
+      <a class="btn-ghost" href="/menu">Menu</a>
       <a class="btn-ghost" href="/contact">Contact</a>
     </p>
   </div>
@@ -321,8 +321,8 @@ main = '''
   <div class="wrap">
     <h1>Message sent — thank you.</h1>
     <p>Your note is on its way to the shop. We'll get back to you as soon as we can — or call (832) 807-8712 and skip the wait.</p>
-    <p style="margin-top:30px">
-      <a class="btn" href="/">Back to the home page</a>&nbsp;&nbsp;
+    <p class="ctas">
+      <a class="btn" href="/">Back to the home page</a>
       <a class="btn-ghost" href="/menu">See the menu</a>
     </p>
   </div>
