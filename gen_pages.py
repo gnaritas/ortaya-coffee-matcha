@@ -70,7 +70,6 @@ main = '''
 <section class="pagehero">
   <div class="wrap">
     ''' + crumb("Coffee") + '''
-    <p class="kicker">Coffee</p>
     <h1>Hot, iced, and sometimes on tap.</h1>
     <p class="lead">Brewed coffee and espresso drinks on the old bank floor — lattes hot or iced, shaken espresso, and whatever's pouring off the tap today.</p>
   </div>
@@ -135,7 +134,6 @@ main = '''
 <section class="pagehero">
   <div class="wrap">
     ''' + crumb("Matcha") + '''
-    <p class="kicker">Matcha</p>
     <h1>Whisked, hot or iced.</h1>
     <p class="lead">Finely ground green tea whisked into water — the plain way and the sweet way, built to your order at the bar.</p>
   </div>
@@ -199,7 +197,6 @@ main = '''
 <section class="pagehero">
   <div class="wrap">
     ''' + crumb("Visit &amp; contact") + '''
-    <p class="kicker">Visit &amp; contact</p>
     <h1>Come find us in the bank.</h1>
     <p class="lead">Two floors of seating — the bank floor, upstairs, and out front — open 7 a.m. to 7 p.m., every day. The quickest line to the bar is the phone; for anything else, the form below lands at the shop.</p>
   </div>
@@ -259,7 +256,6 @@ main = '''
 <section class="pagehero">
   <div class="wrap">
     ''' + crumb("Privacy") + '''
-    <p class="kicker">Privacy</p>
     <h1>Plain-words privacy.</h1>
     <p class="lead">This site belongs to Ortaya Coffee &amp; Matcha, a coffee and matcha shop in McKinney, Texas. It collects as little as it can — here's all of it.</p>
   </div>

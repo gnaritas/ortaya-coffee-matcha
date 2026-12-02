@@ -134,6 +134,7 @@ form.cform{display:grid;gap:14px;max-width:640px}
 .field textarea{min-height:140px;resize:vertical}
 .field input:focus,.field textarea:focus{outline:2px solid var(--jade);border-color:var(--jade)}
 .fine{font-size:13px;color:#8a917c;max-width:60ch}
+a[href^="tel:"]{white-space:nowrap}
 
 /* footer */
 footer.site{background:var(--ink);border-top:2px solid var(--brass);padding:54px 0 30px;margin-top:0}
@@ -142,8 +143,8 @@ footer.site{background:var(--ink);border-top:2px solid var(--brass);padding:54px
 .footgrid p{font-size:14.5px;color:#a9b296}
 .footgrid a{color:#cfd6ba}
 .fhead{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-lit);margin-bottom:8px}
-.wave{height:14px;margin-bottom:26px;background:repeating-linear-gradient(90deg,transparent 0 22px,var(--brass) 22px 24px);opacity:.55;border-radius:2px}
-.footline{text-align:center;font-size:12.5px;color:#7f8a6d;letter-spacing:.14em;text-transform:uppercase;margin:34px 0 0;padding-top:22px;border-top:1px solid var(--line-dark)}
+.wave{height:14px;margin-bottom:26px;background:repeating-linear-gradient(90deg,var(--brass) 0 2px,transparent 2px 24px);opacity:.55;border-radius:2px}
+.footline{text-align:center;font-size:12.5px;color:#7f8a6d;letter-spacing:.14em;text-transform:uppercase;margin:34px 0 0;padding-top:22px;border-top:1px solid var(--line-dark);text-wrap:balance}
 
 /* utility bands */
 .utilband{text-align:center;padding:100px 0 110px}
