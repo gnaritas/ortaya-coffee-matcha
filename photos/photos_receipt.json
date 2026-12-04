@@ -1,0 +1,71 @@
+{
+ "slug": "ortaya-coffee-matcha",
+ "biz": "Ortaya Coffee & Matcha",
+ "detail_name": "Ortaya Coffee & Matcha",
+ "matched_name": "Ortaya Coffee & Matcha",
+ "matched_addr": "110 N Tennessee St, McKinney, TX 75069",
+ "fid": "0x864c13f39a093a5b:0xe4b9e8372314a88d",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-04T01:08:31-0800",
+ "updated": "2026-12-04 (t_8f5da705: per-photo source URLs added; gallery set reordered branded-first [1,4,3,2]; photo-3 recompressed <=150KB; signage vision-checked all 6)",
+ "signage_note": "no foreign business name in any photo; FIRST NATIONAL BANK frieze = the historic building itself (shop is inside the 1915 First National Bank bldg per registry); photo-1 carries the Ortaya banner; zero HOLD triggers",
+ "count": 6,
+ "gallery_eligible": 4,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJ00KKvnXFtlPdaCN4NfuESRVR2--ljLe733bOK9uQRUMu3CPEGKT1VNEOIkbEHCEAdQmJem5B_ClXxJJEVAYPeebUieFoTW5GIoSED7u9b8MofWKgyyBmXiKz2AOVyJqHVi3q4HPZVlg",
+   "bytes": 142694,
+   "w": 900,
+   "h": 675,
+   "sha256": "0c9cad6e6ddcc897",
+   "verdict": "MATCH - exterior: 1915 First National Bank bldg facade with Ortaya COFFEE & MATCHA portico banner; frieze reads FIRST NATIONAL BANK (historic building name, shop address per registry 12862)"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmdSIxg2vhCwCsDEQu0rLZ5rVcdEoyCul1dXxj6_CJX-oNyplg2fvxUtrIc1BrUPg-xXqp3A63J78EgX2t1BEkmT2mJp6Fl6FjziB4jMVGdExq-MF1eFfQGtZn1cjX6w1Ry7Ob9COXA1SM",
+   "bytes": 48681,
+   "w": 900,
+   "h": 675,
+   "sha256": "1d1d1e66ae19e6cc",
+   "verdict": "MATCH - iced matcha cup branded Ortaya on shop patio, storefront behind (blurred address numeral)"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEnQIak68xxlSXckBpftFkaJF-_fxvhVTEYEAtvAnC0UEwE1wJNUvQ4diyjfJCtNNJj9zNSV90NaaQ0lFeMcKP1AlMkWhI6AmovKnkrmYKNF1Taw3bmtJP63K3ZGu6IVamnMKGOiIqhGpd",
+   "bytes": 122848,
+   "w": 900,
+   "h": 675,
+   "sha256": "072697bb73de4c87",
+   "verdict": "MATCH - coffee counter interior: marble L-counter, pastry case, menu board, retail coffee bags; no foreign business name (FIRE HOSE = building safety sign)"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeavOoeAl1Uxjd_5HyGqyv6j1Y1aMyPIgkXO-blEx_PkVl71aoPV-xwy4oxGVE2fyH1PQSZ6InBfLec8EYm4iQDK-8-CAhckeJa2dDyaYhRtAGOL0neiLDYG2Z2ffd3TqJKjGfsgabwetPT",
+   "bytes": 48420,
+   "w": 900,
+   "h": 675,
+   "sha256": "bc9b0c9a0ff7dd50",
+   "verdict": "MATCH - pastry display case interior with staff; no readable business signage beyond EXIT; own GBP listing"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFw_IbiUirpjbMUxHg1WziGtMcXunJHtaip3KC4ax8B6j3yWn-DtlTZiwOaKNgJPOrOV9yqmxkHqAL1yb6wdOxe4YTeclhsEr4sV4Zk5C7BYiBsJ3XB1LpD8elzGIuwLgAKygiXlNGZe__",
+   "bytes": 130881,
+   "w": 900,
+   "h": 675,
+   "sha256": "3b285d168a1b818a",
+   "verdict": "NOT-GALLERY - bank building exterior only, no Ortaya signage in frame"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2_XO-MJQPNnxXfmaUS3iaS7SGDuwNi70s2qXo_m2EVbLR5iUI75VIXZSTSAZp8amytFrcKp-5EkuCAoEx7htnjegiwypkBV-GmTvvCzhTHxzilMvlvKCrOxtqc5K3ZcYN9_DLcOIX6hwm",
+   "bytes": 116218,
+   "w": 900,
+   "h": 675,
+   "sha256": "cac8c7d4ec1fb3f7",
+   "verdict": "NOT-GALLERY - salon-hang art wall interior, zero shop elements, ambiguous"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
